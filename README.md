@@ -115,4 +115,4 @@ IF(
 
 ## Conclusion
 
-I created this dashboard to showcase insights into salary trends across various data-related job titles. Utilizing data from my Excel course, this dashboard allows users to make informed decisions about their career paths. Exploring the functionalities to understand how location and job type influence salaries.
+I created this dashboard as part of my learning to explore salary trends across different data-related roles. It helped me understand how factors like location and job type influence salaries and how Excel can be used to analyze and present such insights effectively.
